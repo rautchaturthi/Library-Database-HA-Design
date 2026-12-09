@@ -1,0 +1,10 @@
+# Example MySQL 8.0 primary configuration. Adapt paths and sizing.
+[mysqld]
+server-id=101
+log_bin=mysql-bin
+binlog_format=ROW
+gtid_mode=ON
+enforce_gtid_consistency=ON
+sync_binlog=1
+innodb_flush_log_at_trx_commit=1
+log_replica_updates=ON
